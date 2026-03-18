@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Airport Travel Dashboard</title>
+    <meta
+      name="description"
+      content="A shareable airport travel dashboard combining TSA waits, weather, and FAA status snapshots for major US airports."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy-wrap">
+          <p class="eyebrow">Live airport travel snapshot</p>
+          <h1>Airport Travel Dashboard</h1>
+          <p class="hero-copy">
+            A friendlier airport status board for trips: live TSA waits, live surface weather, and snapshot FAA +
+            aviation-weather data for a quick read on whether a normal airport run still looks normal.
+          </p>
+        </div>
+
+        <div class="hero-meta" id="hero-meta">
+          <article class="meta-card">
+            <span class="meta-label">Live TSA feed</span>
+            <strong id="tsa-feed-status">Loading…</strong>
+            <span class="meta-subtext" id="tsa-feed-detail">CNN summary feed</span>
+          </article>
+          <article class="meta-card">
+            <span class="meta-label">Live weather</span>
+            <strong id="weather-feed-status">Loading…</strong>
+            <span class="meta-subtext" id="weather-feed-detail">Open-Meteo conditions</span>
+          </article>
+          <article class="meta-card">
+            <span class="meta-label">FAA + flight weather</span>
+            <strong id="snapshot-feed-status">Loading…</strong>
+            <span class="meta-subtext" id="snapshot-feed-detail">Server-side snapshots for GitHub Pages</span>
+          </article>
+        </div>
+      </header>
+
+      <main>
+        <section class="summary-grid" id="summary-grid" aria-label="Summary cards">
+          <article class="summary-card skeleton"></article>
+          <article class="summary-card skeleton"></article>
+          <article class="summary-card skeleton"></article>
+          <article class="summary-card skeleton"></article>
+          <article class="summary-card skeleton"></article>
+        </section>
+
+        <section class="grid-two top-grid">
+          <section class="panel">
+            <div class="panel-header">
+              <div>
+                <h2>Metro comparisons</h2>
+                <p>Quick picks when you have multiple airport options in the same city.</p>
+              </div>
+            </div>
+            <div id="metro-grid" class="metro-grid">
+              <article class="metro-card skeleton"></article>
+              <article class="metro-card skeleton"></article>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-header">
+              <div>
+                <h2>Traveler tips</h2>
+                <p>Simple guidance based on the combined wait, weather, and FAA picture.</p>
+              </div>
+            </div>
+            <div id="advisory-list" class="advisory-list">
+              <article class="advisory-card skeleton"></article>
+              <article class="advisory-card skeleton"></article>
+              <article class="advisory-card skeleton"></article>
+            </div>
+          </section>
+        </section>
+
+        <section class="panel controls-panel">
+          <div class="panel-header compact">
+            <div>
+              <h2>Airport board</h2>
+              <p>Search, filter, and sort the combined airport view.</p>
+            </div>
+            <div class="timestamp-wrap">
+              <span class="muted">Latest TSA refresh</span>
+              <strong id="last-updated">—</strong>
+            </div>
+          </div>
+
+          <div class="controls-grid">
+            <label class="field">
+              <span>Search airports</span>
+              <input id="search-input" type="search" placeholder="Airport code, name, city…" autocomplete="off" />
+            </label>
+            <label class="field">
+              <span>Wait category</span>
+              <select id="category-filter">
+                <option value="all">All waits</option>
+                <option value="low">Low (0–10 min)</option>
+                <option value="medium">Elevated (11–25 min)</option>
+                <option value="high">High (26+ min)</option>
+                <option value="missing">Missing TSA data</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Travel status</span>
+              <select id="status-filter">
+                <option value="all">All statuses</option>
+                <option value="steady">Steady</option>
+                <option value="watch">Watch</option>
+                <option value="rough">Rough</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Sort by</span>
+              <select id="sort-select">
+                <option value="score-desc">Most concern ↓</option>
+                <option value="wait-desc">Longest wait ↓</option>
+                <option value="wait-asc">Longest wait ↑</option>
+                <option value="airport-asc">Airport A→Z</option>
+                <option value="weather-desc">Worst flight weather ↓</option>
+                <option value="faa-desc">FAA issues first</option>
+              </select>
+            </label>
+          </div>
+
+          <div id="status-banner" class="status-banner info" role="status" aria-live="polite">
+            Loading airport data…
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Airport</th>
+                  <th>Travel status</th>
+                  <th>TSA</th>
+                  <th>Flight weather</th>
+                  <th>Current weather</th>
+                  <th>FAA / forecast</th>
+                  <th>Should I leave earlier?</th>
+                  <th>Sources</th>
+                </tr>
+              </thead>
+              <tbody id="airport-table-body">
+                <tr>
+                  <td colspan="8" class="empty-state">Loading airport board…</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="grid-two bottom-grid">
+          <section class="panel">
+            <div class="panel-header">
+              <div>
+                <h2>Feed notes</h2>
+                <p>What is truly live here versus what is refreshed as a static snapshot.</p>
+              </div>
+            </div>
+            <div id="feed-notes" class="feed-grid"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-header">
+              <div>
+                <h2>Missing from the live TSA pull</h2>
+                <p>Airports CNN expected but did not populate in the latest refresh.</p>
+              </div>
+              <span id="failed-count" class="pill">0</span>
+            </div>
+            <div id="failed-airports" class="failed-list empty-list">No failed airports right now.</div>
+          </section>
+        </section>
+
+        <section class="panel">
+          <div class="panel-header">
+            <div>
+              <h2>Why some feeds are snapshots</h2>
+              <p>GitHub Pages is static, so not every useful travel API can be fetched directly in the browser.</p>
+            </div>
+          </div>
+          <div class="source-chain">
+            <div class="info-grid">
+              <article class="info-card">
+                <h3>Live in the browser</h3>
+                <ul>
+                  <li><strong>CNN TSA feed</strong> for airport security waits.</li>
+                  <li><strong>Open-Meteo</strong> for human-readable current weather.</li>
+                </ul>
+              </article>
+              <article class="info-card">
+                <h3>Refreshed server-side for Pages</h3>
+                <ul>
+                  <li><strong>FAA NAS events</strong> for ground stops, delays, closures, and de-icing.</li>
+                  <li><strong>AviationWeather METAR</strong> for flight categories, visibility, and wind.</li>
+                  <li><strong>AviationWeather TAF</strong> for raw forecast snapshots.</li>
+                </ul>
+              </article>
+              <article class="info-card">
+                <h3>Next-step upgrade path</h3>
+                <ul>
+                  <li>Add a tiny proxy or worker for truly live FAA + METAR.</li>
+                  <li>Parse TAF forecast periods into plain-English delay risk.</li>
+                  <li>Layer in paid flight-status APIs if you ever want airline-specific tracking.</li>
+                </ul>
+              </article>
+            </div>
+            <p>
+              This version stays fully static-friendly for GitHub Pages, but it still pulls in more of the useful travel
+              picture than the TSA-only prototype.
+            </p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <template id="summary-card-template">
+      <article class="summary-card">
+        <span class="summary-label"></span>
+        <strong class="summary-value"></strong>
+        <span class="summary-subtext"></span>
+      </article>
+    </template>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

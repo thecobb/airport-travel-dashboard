@@ -1,0 +1,152 @@
+[
+  {
+    "iata": "ATL",
+    "icao": "KATL",
+    "name": "Hartsfield-Jackson Atlanta International",
+    "city": "Atlanta, GA",
+    "lat": 33.63,
+    "lon": -84.44,
+    "metro": "Atlanta",
+    "officialUrl": "https://www.atl.com/times/"
+  },
+  {
+    "iata": "CLT",
+    "icao": "KCLT",
+    "name": "Charlotte Douglas International",
+    "city": "Charlotte, NC",
+    "lat": 35.22,
+    "lon": -80.95,
+    "metro": "Charlotte",
+    "officialUrl": "https://www.cltairport.com/"
+  },
+  {
+    "iata": "DEN",
+    "icao": "KDEN",
+    "name": "Denver International",
+    "city": "Denver, CO",
+    "lat": 39.85,
+    "lon": -104.66,
+    "metro": "Denver",
+    "officialUrl": "https://www.flydenver.com/security/"
+  },
+  {
+    "iata": "DFW",
+    "icao": "KDFW",
+    "name": "Dallas Fort Worth International",
+    "city": "Dallas, TX",
+    "lat": 32.9,
+    "lon": -97.04,
+    "metro": "Dallas-Fort Worth",
+    "officialUrl": "https://www.dfwairport.com/"
+  },
+  {
+    "iata": "DTW",
+    "icao": "KDTW",
+    "name": "Detroit Metropolitan Wayne County",
+    "city": "Detroit, MI",
+    "lat": 42.21,
+    "lon": -83.35,
+    "metro": "Detroit",
+    "officialUrl": "https://www.metroairport.com/"
+  },
+  {
+    "iata": "EWR",
+    "icao": "KEWR",
+    "name": "Newark Liberty International",
+    "city": "Newark, NJ",
+    "lat": 40.69,
+    "lon": -74.17,
+    "metro": "NYC",
+    "officialUrl": "https://www.newarkairport.com/"
+  },
+  {
+    "iata": "HOU",
+    "icao": "KHOU",
+    "name": "William P. Hobby",
+    "city": "Houston, TX",
+    "lat": 29.65,
+    "lon": -95.28,
+    "metro": "Houston",
+    "officialUrl": "https://fly2houston.com/hou/security/"
+  },
+  {
+    "iata": "IAH",
+    "icao": "KIAH",
+    "name": "George Bush Intercontinental",
+    "city": "Houston, TX",
+    "lat": 29.98,
+    "lon": -95.34,
+    "metro": "Houston",
+    "officialUrl": "https://fly2houston.com/iah/security/"
+  },
+  {
+    "iata": "JFK",
+    "icao": "KJFK",
+    "name": "John F. Kennedy International",
+    "city": "New York, NY",
+    "lat": 40.64,
+    "lon": -73.78,
+    "metro": "NYC",
+    "officialUrl": "https://www.jfkairport.com/"
+  },
+  {
+    "iata": "LAX",
+    "icao": "KLAX",
+    "name": "Los Angeles International",
+    "city": "Los Angeles, CA",
+    "lat": 33.94,
+    "lon": -118.41,
+    "metro": "Los Angeles",
+    "officialUrl": "https://www.flylax.com/wait-times"
+  },
+  {
+    "iata": "LGA",
+    "icao": "KLGA",
+    "name": "LaGuardia",
+    "city": "New York, NY",
+    "lat": 40.78,
+    "lon": -73.87,
+    "metro": "NYC",
+    "officialUrl": "https://www.laguardiaairport.com/"
+  },
+  {
+    "iata": "MCO",
+    "icao": "KMCO",
+    "name": "Orlando International",
+    "city": "Orlando, FL",
+    "lat": 28.43,
+    "lon": -81.31,
+    "metro": "Orlando",
+    "officialUrl": "https://flymco.com/security/"
+  },
+  {
+    "iata": "MIA",
+    "icao": "KMIA",
+    "name": "Miami International",
+    "city": "Miami, FL",
+    "lat": 25.79,
+    "lon": -80.29,
+    "metro": "Miami",
+    "officialUrl": "https://www.miami-airport.com/tsa-waittimes.asp"
+  },
+  {
+    "iata": "MSP",
+    "icao": "KMSP",
+    "name": "Minneapolis-St. Paul International",
+    "city": "Minneapolis, MN",
+    "lat": 44.88,
+    "lon": -93.22,
+    "metro": "Twin Cities",
+    "officialUrl": "https://www.mspairport.com/airport/security-screening/security-wait-times"
+  },
+  {
+    "iata": "SLC",
+    "icao": "KSLC",
+    "name": "Salt Lake City International",
+    "city": "Salt Lake City, UT",
+    "lat": 40.79,
+    "lon": -111.98,
+    "metro": "Salt Lake City",
+    "officialUrl": "https://slcairport.com/"
+  }
+]

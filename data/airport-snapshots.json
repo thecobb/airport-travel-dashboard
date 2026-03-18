@@ -1,0 +1,675 @@
+{
+  "generated_at": "2026-03-18T07:38:55.144Z",
+  "tracked_airports": [
+    "ATL",
+    "CLT",
+    "DEN",
+    "DFW",
+    "DTW",
+    "EWR",
+    "HOU",
+    "IAH",
+    "JFK",
+    "LAX",
+    "LGA",
+    "MCO",
+    "MIA",
+    "MSP",
+    "SLC"
+  ],
+  "sources": {
+    "metar": {
+      "ok": true,
+      "url": "https://aviationweather.gov/api/data/metar?ids=KATL%2CKCLT%2CKDEN%2CKDFW%2CKDTW%2CKEWR%2CKHOU%2CKIAH%2CKJFK%2CKLAX%2CKLGA%2CKMCO%2CKMIA%2CKMSP%2CKSLC&format=json",
+      "status": 200,
+      "fetched_at": "2026-03-18T07:38:54.987Z",
+      "error": null,
+      "records": 15
+    },
+    "taf": {
+      "ok": true,
+      "url": "https://aviationweather.gov/api/data/taf?ids=KATL%2CKCLT%2CKDEN%2CKDFW%2CKDTW%2CKEWR%2CKHOU%2CKIAH%2CKJFK%2CKLAX%2CKLGA%2CKMCO%2CKMIA%2CKMSP%2CKSLC&format=json",
+      "status": 200,
+      "fetched_at": "2026-03-18T07:38:55.010Z",
+      "error": null,
+      "records": 15
+    },
+    "faa": {
+      "ok": true,
+      "url": "https://nasstatus.faa.gov/api/airport-events",
+      "status": 200,
+      "fetched_at": "2026-03-18T07:38:55.011Z",
+      "error": null,
+      "records": 9
+    }
+  },
+  "airports": {
+    "ATL": {
+      "metar": {
+        "icaoId": "KATL",
+        "receiptTime": "2026-03-18T06:58:29.076Z",
+        "obsTime": 1773816720,
+        "reportTime": "2026-03-18T07:00:00.000Z",
+        "temp": 1.7,
+        "dewp": -8.9,
+        "wdir": 310,
+        "wspd": 3,
+        "visib": "10+",
+        "altim": 1023.8,
+        "slp": 1024.4,
+        "qcField": 12,
+        "metarType": "METAR",
+        "rawOb": "METAR KATL 180652Z 31003KT 10SM SCT200 02/M09 A3023 RMK AO2 SLP244 T00171089 $",
+        "lat": 33.6297,
+        "lon": -84.4422,
+        "elev": 309,
+        "name": "Atlanta/Hartsfield-Jackson Intl, GA, US",
+        "cover": "SCT",
+        "clouds": [
+          {
+            "cover": "SCT",
+            "base": 20000
+          }
+        ],
+        "fltCat": "VFR"
+      },
+      "taf": {
+        "icaoId": "KATL",
+        "issueTime": "2026-03-18T07:34:00.000Z",
+        "validTimeFrom": 1773820800,
+        "validTimeTo": 1773921600,
+        "rawTAF": "TAF KATL 180734Z 1808/1912 34003KT P6SM BKN250 FM181200 05003KT P6SM BKN100 FM181800 21004KT P6SM SCT150 BKN250 FM190000 VRB03KT P6SM FEW250",
+        "name": "Atlanta/Hartsfield-Jackson Intl"
+      },
+      "faa": null
+    },
+    "CLT": {
+      "metar": {
+        "icaoId": "KCLT",
+        "receiptTime": "2026-03-18T07:12:46.178Z",
+        "obsTime": 1773816720,
+        "reportTime": "2026-03-18T07:00:00.000Z",
+        "temp": 0.6,
+        "dewp": -8.9,
+        "wdir": 50,
+        "wspd": 6,
+        "visib": "10+",
+        "altim": 1024.8,
+        "slp": 1026.6,
+        "qcField": 5,
+        "metarType": "METAR",
+        "rawOb": "METAR KCLT 180652Z COR 05006KT 10SM BKN250 01/M09 A3026 RMK AO2 SLP266 T00061089",
+        "lat": 35.2225,
+        "lon": -80.9543,
+        "elev": 223,
+        "name": "Charlotte/Douglas Intl, NC, US",
+        "cover": "BKN",
+        "clouds": [
+          {
+            "cover": "BKN",
+            "base": 25000
+          }
+        ],
+        "fltCat": "VFR"
+      },
+      "taf": {
+        "icaoId": "KCLT",
+        "issueTime": "2026-03-18T05:20:00.000Z",
+        "validTimeFrom": 1773813600,
+        "validTimeTo": 1773921600,
+        "rawTAF": "TAF KCLT 180520Z 1806/1912 04005KT P6SM BKN250 FM181800 15002KT P6SM FEW230 FM182100 20002KT P6SM FEW210 FM190000 17002KT P6SM FEW160",
+        "name": "Charlotte/Douglas Intl"
+      },
+      "faa": null
+    },
+    "DEN": {
+      "metar": {
+        "icaoId": "KDEN",
+        "receiptTime": "2026-03-18T07:03:32.856Z",
+        "obsTime": 1773816780,
+        "reportTime": "2026-03-18T07:00:00.000Z",
+        "temp": 11.1,
+        "dewp": -5,
+        "wdir": 320,
+        "wspd": 3,
+        "visib": "10+",
+        "altim": 1018.4,
+        "slp": 1012.8,
+        "qcField": 4,
+        "maxT24": 22.8,
+        "minT24": 0.6,
+        "metarType": "METAR",
+        "rawOb": "METAR KDEN 180653Z 32003KT 10SM FEW150 SCT180 BKN220 11/M05 A3007 RMK AO2 SLP128 T01111050 402280006",
+        "lat": 39.8466,
+        "lon": -104.6562,
+        "elev": 1656,
+        "name": "Denver Intl, CO, US",
+        "cover": "BKN",
+        "clouds": [
+          {
+            "cover": "FEW",
+            "base": 15000
+          },
+          {
+            "cover": "SCT",
+            "base": 18000
+          },
+          {
+            "cover": "BKN",
+            "base": 22000
+          }
+        ],
+        "fltCat": "VFR"
+      },
+      "taf": {
+        "icaoId": "KDEN",
+        "issueTime": "2026-03-18T05:27:00.000Z",
+        "validTimeFrom": 1773813600,
+        "validTimeTo": 1773921600,
+        "rawTAF": "TAF KDEN 180527Z 1806/1912 23008KT P6SM FEW140 BKN220 FM181300 25010KT P6SM FEW140 FM181800 28012G20KT P6SM FEW220 FM182100 31015G25KT P6SM FEW220 FM190100 28012KT P6SM FEW220 FM190300 23012KT P6SM FEW220",
+        "name": "Denver Intl"
+      },
+      "faa": null
+    },
+    "DFW": {
+      "metar": {
+        "icaoId": "KDFW",
+        "receiptTime": "2026-03-18T07:03:34.284Z",
+        "obsTime": 1773816780,
+        "reportTime": "2026-03-18T07:00:00.000Z",
+        "temp": 11.1,
+        "dewp": -5.6,
+        "wdir": 190,
+        "wspd": 12,
+        "visib": "10+",
+        "altim": 1019.4,
+        "slp": 1018.8,
+        "qcField": 4,
+        "metarType": "METAR",
+        "rawOb": "METAR KDFW 180653Z 19012KT 10SM BKN250 11/M06 A3010 RMK AO2 SLP188 T01111056",
+        "lat": 32.8974,
+        "lon": -97.022,
+        "elev": 168,
+        "name": "Dallas-Ft Worth Intl, TX, US",
+        "cover": "BKN",
+        "clouds": [
+          {
+            "cover": "BKN",
+            "base": 25000
+          }
+        ],
+        "fltCat": "VFR"
+      },
+      "taf": {
+        "icaoId": "KDFW",
+        "issueTime": "2026-03-18T05:36:00.000Z",
+        "validTimeFrom": 1773813600,
+        "validTimeTo": 1773921600,
+        "rawTAF": "TAF KDFW 180536Z 1806/1912 18012KT P6SM BKN250 FM181500 20015KT P6SM SCT250 FM190100 18008KT P6SM FEW250",
+        "name": "Dallas-Ft Worth Intl"
+      },
+      "faa": null
+    },
+    "DTW": {
+      "metar": {
+        "icaoId": "KDTW",
+        "receiptTime": "2026-03-18T07:03:48.673Z",
+        "obsTime": 1773816780,
+        "reportTime": "2026-03-18T07:00:00.000Z",
+        "temp": -7.2,
+        "dewp": -14.4,
+        "wdir": 200,
+        "wspd": 4,
+        "visib": "10+",
+        "altim": 1024.1,
+        "slp": 1025,
+        "qcField": 4,
+        "metarType": "METAR",
+        "rawOb": "METAR KDTW 180653Z 20004KT 10SM FEW075 SCT180 M07/M14 A3024 RMK AO2 SLP250 T10721144",
+        "lat": 42.2311,
+        "lon": -83.3312,
+        "elev": 192,
+        "name": "Detroit/Metro Wayne Cnty, MI, US",
+        "cover": "SCT",
+        "clouds": [
+          {
+            "cover": "FEW",
+            "base": 7500
+          },
+          {
+            "cover": "SCT",
+            "base": 18000
+          }
+        ],
+        "fltCat": "VFR"
+      },
+      "taf": {
+        "icaoId": "KDTW",
+        "issueTime": "2026-03-18T05:38:00.000Z",
+        "validTimeFrom": 1773813600,
+        "validTimeTo": 1773921600,
+        "rawTAF": "TAF KDTW 180538Z 1806/1912 26007KT P6SM SCT050 BKN150 FM180900 VRB04KT P6SM SCT050 OVC120 FM181200 17011KT P6SM BKN050 OVC080 FM181600 19012G22KT P6SM OVC040 FM182200 20010KT P6SM BKN040 OVC060",
+        "name": "Detroit/Metro Wayne Cnty"
+      },
+      "faa": null
+    },
+    "EWR": {
+      "metar": {
+        "icaoId": "KEWR",
+        "receiptTime": "2026-03-18T06:58:26.485Z",
+        "obsTime": 1773816660,
+        "reportTime": "2026-03-18T07:00:00.000Z",
+        "temp": -1.7,
+        "dewp": -10.6,
+        "wdir": 310,
+        "wspd": 8,
+        "visib": "10+",
+        "altim": 1025.1,
+        "slp": 1024.8,
+        "qcField": 12,
+        "metarType": "METAR",
+        "rawOb": "METAR KEWR 180651Z 31008KT 10SM FEW040 FEW250 M02/M11 A3027 RMK AO2 SLP248 T10171106 $",
+        "lat": 40.6828,
+        "lon": -74.1692,
+        "elev": 2,
+        "name": "Newark Intl, NJ, US",
+        "cover": "FEW",
+        "clouds": [
+          {
+            "cover": "FEW",
+            "base": 4000
+          },
+          {
+            "cover": "FEW",
+            "base": 25000
+          }
+        ],
+        "fltCat": "VFR"
+      },
+      "taf": {
+        "icaoId": "KEWR",
+        "issueTime": "2026-03-18T05:31:00.000Z",
+        "validTimeFrom": 1773813600,
+        "validTimeTo": 1773921600,
+        "rawTAF": "TAF KEWR 180531Z 1806/1912 31012G21KT P6SM SCT070 FM180800 31010KT P6SM FEW060 FM181400 32007KT P6SM BKN150 TEMPO 1815/1819 VRB04KT FM181900 18008KT P6SM SCT150 FM190000 16005KT P6SM BKN120",
+        "name": "Newark Intl"
+      },
+      "faa": null
+    },
+    "HOU": {
+      "metar": {
+        "icaoId": "KHOU",
+        "receiptTime": "2026-03-18T07:03:34.509Z",
+        "obsTime": 1773816780,
+        "reportTime": "2026-03-18T07:00:00.000Z",
+        "temp": 8.9,
+        "dewp": 1.7,
+        "wdir": 0,
+        "wspd": 0,
+        "visib": "10+",
+        "altim": 1024.8,
+        "slp": 1025.2,
+        "qcField": 12,
+        "metarType": "METAR",
+        "rawOb": "METAR KHOU 180653Z 00000KT 10SM FEW250 09/02 A3026 RMK AO2 SLP252 T00890017 $",
+        "lat": 29.6458,
+        "lon": -95.2821,
+        "elev": 13,
+        "name": "Houston/Hobby Arpt, TX, US",
+        "cover": "FEW",
+        "clouds": [
+          {
+            "cover": "FEW",
+            "base": 25000
+          }
+        ],
+        "fltCat": "VFR"
+      },
+      "taf": {
+        "icaoId": "KHOU",
+        "issueTime": "2026-03-18T05:20:00.000Z",
+        "validTimeFrom": 1773813600,
+        "validTimeTo": 1773900000,
+        "rawTAF": "TAF KHOU 180520Z 1806/1906 15004KT P6SM SCT250 FM181600 17010KT P6SM SCT250 FM182000 16010KT P6SM FEW040 SCT250 FM190300 17005KT P6SM SCT250",
+        "name": "Houston/Hobby Arpt"
+      },
+      "faa": null
+    },
+    "IAH": {
+      "metar": {
+        "icaoId": "KIAH",
+        "receiptTime": "2026-03-18T07:03:32.347Z",
+        "obsTime": 1773816780,
+        "reportTime": "2026-03-18T07:00:00.000Z",
+        "temp": 6.1,
+        "dewp": 2.2,
+        "wdir": 160,
+        "wspd": 4,
+        "visib": "10+",
+        "altim": 1024.5,
+        "slp": 1024.5,
+        "qcField": 4,
+        "metarType": "METAR",
+        "rawOb": "METAR KIAH 180653Z 16004KT 10SM FEW250 06/02 A3025 RMK AO2 SLP245 T00610022",
+        "lat": 29.9844,
+        "lon": -95.3607,
+        "elev": 27,
+        "name": "Houston/Bush Intl, TX, US",
+        "cover": "FEW",
+        "clouds": [
+          {
+            "cover": "FEW",
+            "base": 25000
+          }
+        ],
+        "fltCat": "VFR"
+      },
+      "taf": {
+        "icaoId": "KIAH",
+        "issueTime": "2026-03-18T05:20:00.000Z",
+        "validTimeFrom": 1773813600,
+        "validTimeTo": 1773921600,
+        "rawTAF": "TAF KIAH 180520Z 1806/1912 18004KT P6SM SCT250 FM181600 17008KT P6SM SCT250 FM182000 16009KT P6SM FEW040 SCT250 FM190300 17005KT P6SM SCT250",
+        "name": "Houston/Bush Intl"
+      },
+      "faa": null
+    },
+    "JFK": {
+      "metar": {
+        "icaoId": "KJFK",
+        "receiptTime": "2026-03-18T07:03:48.073Z",
+        "obsTime": 1773816660,
+        "reportTime": "2026-03-18T07:00:00.000Z",
+        "temp": -1.7,
+        "dewp": -10.6,
+        "wdir": 320,
+        "wspd": 11,
+        "visib": "10+",
+        "altim": 1024.8,
+        "slp": 1024.5,
+        "qcField": 4,
+        "metarType": "METAR",
+        "rawOb": "METAR KJFK 180651Z 32011KT 10SM SCT055 SCT250 M02/M11 A3026 RMK AO2 SLP245 T10171106",
+        "lat": 40.6392,
+        "lon": -73.7639,
+        "elev": 3,
+        "name": "New York/JF Kennedy Intl, NY, US",
+        "cover": "SCT",
+        "clouds": [
+          {
+            "cover": "SCT",
+            "base": 5500
+          },
+          {
+            "cover": "SCT",
+            "base": 25000
+          }
+        ],
+        "fltCat": "VFR"
+      },
+      "taf": {
+        "icaoId": "KJFK",
+        "issueTime": "2026-03-18T05:31:00.000Z",
+        "validTimeFrom": 1773813600,
+        "validTimeTo": 1773921600,
+        "rawTAF": "TAF KJFK 180531Z 1806/1912 30013G25KT P6SM SCT070 FM180800 31012KT P6SM FEW060 FM181400 33008KT P6SM BKN150 TEMPO 1815/1819 VRB05KT FM181900 18009KT P6SM SCT150 FM190000 16006KT P6SM BKN120",
+        "name": "New York/JF Kennedy Intl"
+      },
+      "faa": null
+    },
+    "LAX": {
+      "metar": {
+        "icaoId": "KLAX",
+        "receiptTime": "2026-03-18T07:03:37.114Z",
+        "obsTime": 1773816780,
+        "reportTime": "2026-03-18T07:00:00.000Z",
+        "temp": 20,
+        "dewp": 13.3,
+        "wdir": 100,
+        "wspd": 3,
+        "visib": "10+",
+        "altim": 1014.6,
+        "slp": 1014.3,
+        "qcField": 12,
+        "metarType": "METAR",
+        "rawOb": "METAR KLAX 180653Z 10003KT 10SM CLR 20/13 A2996 RMK AO2 SLP143 T02000133 $",
+        "lat": 33.9382,
+        "lon": -118.3866,
+        "elev": 30,
+        "name": "Los Angeles Intl, CA, US",
+        "cover": "CLR",
+        "clouds": [],
+        "fltCat": "VFR"
+      },
+      "taf": {
+        "icaoId": "KLAX",
+        "issueTime": "2026-03-18T06:05:00.000Z",
+        "validTimeFrom": 1773813600,
+        "validTimeTo": 1773921600,
+        "rawTAF": "TAF KLAX 180605Z 1806/1912 25005KT P6SM SKC FM180800 VRB03KT P6SM SKC FM181900 25006KT P6SM SKC FM182000 26012KT P6SM SKC FM190400 26005KT P6SM SKC FM191100 VRB03KT 6SM BR VCFG SCT004",
+        "name": "Los Angeles Intl"
+      },
+      "faa": null
+    },
+    "LGA": {
+      "metar": {
+        "icaoId": "KLGA",
+        "receiptTime": "2026-03-18T06:58:31.109Z",
+        "obsTime": 1773816660,
+        "reportTime": "2026-03-18T07:00:00.000Z",
+        "temp": -1.1,
+        "dewp": -9.4,
+        "wdir": 330,
+        "wspd": 13,
+        "visib": "10+",
+        "altim": 1024.5,
+        "slp": 1024.2,
+        "qcField": 4,
+        "metarType": "METAR",
+        "rawOb": "METAR KLGA 180651Z 33013KT 10SM FEW060 M01/M09 A3025 RMK AO2 SLP242 T10111094",
+        "lat": 40.7794,
+        "lon": -73.8803,
+        "elev": 9,
+        "name": "New York/La Guardia Arpt, NY, US",
+        "cover": "FEW",
+        "clouds": [
+          {
+            "cover": "FEW",
+            "base": 6000
+          }
+        ],
+        "fltCat": "VFR"
+      },
+      "taf": {
+        "icaoId": "KLGA",
+        "issueTime": "2026-03-18T05:31:00.000Z",
+        "validTimeFrom": 1773813600,
+        "validTimeTo": 1773921600,
+        "rawTAF": "TAF KLGA 180531Z 1806/1912 30014G22KT P6SM SCT070 FM180800 31012KT P6SM FEW060 FM181400 33008KT P6SM BKN150 TEMPO 1816/1820 VRB05KT FM182000 17008KT P6SM SCT150 FM190000 16005KT P6SM BKN120",
+        "name": "New York/La Guardia Arpt"
+      },
+      "faa": null
+    },
+    "MCO": {
+      "metar": {
+        "icaoId": "KMCO",
+        "receiptTime": "2026-03-18T07:03:48.107Z",
+        "obsTime": 1773816780,
+        "reportTime": "2026-03-18T07:00:00.000Z",
+        "temp": 10.6,
+        "dewp": 0,
+        "wdir": 360,
+        "wspd": 10,
+        "wgst": 19,
+        "visib": "10+",
+        "altim": 1022.4,
+        "slp": 1022.1,
+        "qcField": 12,
+        "metarType": "METAR",
+        "rawOb": "METAR KMCO 180653Z 36010G19KT 10SM BKN210 11/00 A3019 RMK AO2 SLP221 T01060000 $",
+        "lat": 28.4182,
+        "lon": -81.3241,
+        "elev": 27,
+        "name": "Orlando Intl, FL, US",
+        "cover": "BKN",
+        "clouds": [
+          {
+            "cover": "BKN",
+            "base": 21000
+          }
+        ],
+        "fltCat": "VFR"
+      },
+      "taf": {
+        "icaoId": "KMCO",
+        "issueTime": "2026-03-18T05:34:00.000Z",
+        "validTimeFrom": 1773813600,
+        "validTimeTo": 1773921600,
+        "rawTAF": "TAF KMCO 180534Z 1806/1912 35009KT P6SM SCT150 BKN250 FM181500 01012KT P6SM FEW035 SCT250 FM182000 03012KT P6SM SCT050 BKN250 FM190300 35009KT P6SM FEW035 BKN250",
+        "name": "Orlando Intl"
+      },
+      "faa": null
+    },
+    "MIA": {
+      "metar": {
+        "icaoId": "KMIA",
+        "receiptTime": "2026-03-18T06:57:55.856Z",
+        "obsTime": 1773816780,
+        "reportTime": "2026-03-18T07:00:00.000Z",
+        "temp": 13.3,
+        "dewp": 12.2,
+        "wdir": 330,
+        "wspd": 9,
+        "wgst": 15,
+        "visib": "10+",
+        "altim": 1018.4,
+        "slp": 1018.1,
+        "qcField": 12,
+        "metarType": "METAR",
+        "rawOb": "METAR KMIA 180653Z 33009G15KT 10SM OVC012 13/12 A3007 RMK AO2 SLP181 T01330122 $",
+        "lat": 25.7881,
+        "lon": -80.3169,
+        "elev": 1,
+        "name": "Miami Intl, FL, US",
+        "cover": "OVC",
+        "clouds": [
+          {
+            "cover": "OVC",
+            "base": 1200
+          }
+        ],
+        "fltCat": "MVFR"
+      },
+      "taf": {
+        "icaoId": "KMIA",
+        "issueTime": "2026-03-18T05:20:00.000Z",
+        "validTimeFrom": 1773813600,
+        "validTimeTo": 1773921600,
+        "rawTAF": "TAF KMIA 180520Z 1806/1912 35010KT P6SM VCSH OVC010 FM181400 01010G20KT P6SM VCSH BKN020 OVC040",
+        "name": "Miami Intl"
+      },
+      "faa": null
+    },
+    "MSP": {
+      "metar": {
+        "icaoId": "KMSP",
+        "receiptTime": "2026-03-18T07:03:49.938Z",
+        "obsTime": 1773816780,
+        "reportTime": "2026-03-18T07:00:00.000Z",
+        "temp": -6.1,
+        "dewp": -8.9,
+        "wdir": 150,
+        "wspd": 8,
+        "visib": "10+",
+        "altim": 1010.6,
+        "slp": 1011.8,
+        "qcField": 4,
+        "precip": 0.005,
+        "metarType": "METAR",
+        "rawOb": "METAR KMSP 180653Z 15008KT 10SM OVC016 M06/M09 A2984 RMK AO2 SNE12 SLP118 P0000 T10611089",
+        "lat": 44.8852,
+        "lon": -93.2313,
+        "elev": 255,
+        "name": "Minneapolis-St Paul Intl, MN, US",
+        "cover": "OVC",
+        "clouds": [
+          {
+            "cover": "OVC",
+            "base": 1600
+          }
+        ],
+        "fltCat": "MVFR"
+      },
+      "taf": {
+        "icaoId": "KMSP",
+        "issueTime": "2026-03-18T06:15:00.000Z",
+        "validTimeFrom": 1773813600,
+        "validTimeTo": 1773921600,
+        "rawTAF": "TAF KMSP 180615Z 1806/1912 17009KT P6SM OVC014 FM180900 17005KT P6SM FEW035 FM181900 22004KT P6SM BKN120 FM190400 VRB03KT 6SM BR BKN120",
+        "name": "Minneapolis-St Paul Intl"
+      },
+      "faa": {
+        "airportId": "MSP",
+        "groundStop": null,
+        "groundDelay": null,
+        "airportClosure": null,
+        "freeForm": null,
+        "arrivalDelay": null,
+        "departureDelay": null,
+        "airportConfig": null,
+        "deicing": {
+          "id": "9e13665e-d5c7-4780-b41c-8fde7f05b742",
+          "createdAt": "2026-03-18T00:14:53Z",
+          "airportId": "MSP",
+          "updatedAt": "2026-03-18T00:14:53Z",
+          "eventTime": "2026-03-17T22:22:00Z",
+          "expTime": "2026-03-18T07:59:59Z"
+        },
+        "airportLongName": "Minneapolis-St Paul International/Wold-Chamberlain",
+        "latitude": "44.8848",
+        "longitude": "-93.2223"
+      }
+    },
+    "SLC": {
+      "metar": {
+        "icaoId": "KSLC",
+        "receiptTime": "2026-03-18T07:04:33.982Z",
+        "obsTime": 1773816840,
+        "reportTime": "2026-03-18T07:00:00.000Z",
+        "temp": 12.2,
+        "dewp": -1.7,
+        "wdir": 140,
+        "wspd": 9,
+        "visib": "10+",
+        "altim": 1022.8,
+        "slp": 1019.6,
+        "qcField": 12,
+        "maxT24": 21.7,
+        "minT24": 5,
+        "metarType": "METAR",
+        "rawOb": "METAR KSLC 180654Z 14009KT 10SM FEW260 12/M02 A3020 RMK AO2 SLP196 T01221017 402170050 $",
+        "lat": 40.7707,
+        "lon": -111.965,
+        "elev": 1286,
+        "name": "Salt Lake City Intl, UT, US",
+        "cover": "FEW",
+        "clouds": [
+          {
+            "cover": "FEW",
+            "base": 26000
+          }
+        ],
+        "fltCat": "VFR"
+      },
+      "taf": {
+        "icaoId": "KSLC",
+        "issueTime": "2026-03-18T05:20:00.000Z",
+        "validTimeFrom": 1773813600,
+        "validTimeTo": 1773921600,
+        "rawTAF": "TAF KSLC 180520Z 1806/1912 15005KT P6SM SCT250 FM182100 32007KT P6SM SKC FM190300 15005KT P6SM SKC",
+        "name": "Salt Lake City Intl"
+      },
+      "faa": null
+    }
+  }
+}
